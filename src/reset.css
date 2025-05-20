@@ -1,0 +1,96 @@
+* {
+  margin: 0;
+  padding: 0;
+  border: none;
+  box-sizing: border-box;
+}
+
+body {
+
+  min-height: 100vh;
+
+  /*  
+  line-height: 1.4rem;
+  color: ;
+  background-color: ;
+  font-smooth: always; */
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+span,
+a {
+  font-style: inherit;
+  text-decoration: none;
+}
+
+a{
+  color: inherit;
+}
+
+img {
+
+  max-width: 100%;
+  display: block;
+  width: 100%;
+  /*object-fit: cover;
+    object-position: center center; */
+}
+
+
+/* picture,
+video,
+iframe,
+figure,*/
+
+
+li {
+  list-style: none;
+}
+
+
+/* form,
+label,
+select,
+button, */
+input,
+textarea {
+  font-family: inherit;
+  font-size: inherit;
+  background-color: transparent;
+  outline: none;
+
+  /*  display: block;
+  color: inherit;
+  hyphens: auto;
+  appearance: none; */
+}
+
+
+
+
+/* RESETS OPCIONALES
+
+
+blockquote:before , blockquote:after , q:before , q:after{
+  content: "";
+  content: none;
+}
+
+html{
+  scroll-behavior: smooth;
+}
+
+a{
+  display: block;
+}
+
+p a{
+  display: inline;
+}
+
+*/

@@ -1,0 +1,158 @@
+
+.slider {
+    position: relative;
+    overflow: hidden;
+    position: relative;
+}
+
+.slider__container {
+    display: flex;
+}
+
+.slider__image {
+    width: 100%;
+    min-height: min-content;
+}
+
+.slider__btn-left {
+    font-size: 30px;
+    color: white;
+    position: absolute;
+    top: 50%;
+    left: 10px;
+}
+
+.slider__btn-right {
+    font-size: 30px;
+    color: white;
+    position: absolute;
+    top: 50%;
+    right: 10px;
+}
+
+
+
+
+/* MAIN */
+
+
+.main__section {
+    text-align: center;
+}
+
+.main__card {
+    display: flex;
+    margin-bottom: 40px;
+    justify-content: start;
+}
+
+.main__card img {
+    width: 50%;
+    border-radius: 5px;
+
+}
+
+.main__card-content {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+
+    padding: 10px 14px;
+    width: 50%;
+    height: 100%;
+    align-self: center;
+    box-shadow: 0 3px 6px #00000029;
+
+}
+
+.main__links{
+    color: var(--secondary-color);
+
+}
+.main__seeMore {
+    margin-right: 20px;
+    font-weight: 600;
+    font-size: 1.1rem;
+}
+
+.main__card--physical {
+    justify-content: end;
+}
+
+
+/* NOTICIAS */
+
+.news {
+    background-color: #eff4ff;
+}
+
+.news__title {
+    margin-bottom: 35px;
+}
+
+.news__wrapper {
+    display: flex;
+    justify-content: space-between;
+}
+
+.news__item {
+    width: 32%;
+    box-shadow: 2px 2px 8px rgb(0 0 0 / 20%);
+    position: relative;
+    overflow: hidden;
+}
+
+.news__item img {
+    transition: transform 0.5s ease-in-out, filter 0.5s ease-in-out;
+
+}
+
+.news__item:hover{
+    cursor: pointer;
+}
+
+.news__item:hover  img {
+    transform: scale(1.01);
+    filter: brightness(60%) 
+}
+
+.news__content{
+    padding: 20px 16px 50px;
+    
+}
+
+.news h4{
+    margin-bottom: 14px;
+}   
+
+.news__read{
+    position: absolute;
+    bottom: 20px;
+    right: 20px;
+    color: var(--secondary-color);
+    font-weight: 600;
+    font-size: 1.1rem;
+}
+
+
+/* SECCION CONTACTO */
+
+.contacto {
+    background-image: url(/images/contacto/contactanos.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center center;
+    background-attachment: fixed;
+}
+
+
+.contacto__conteiner {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    padding: 60px 0;
+}
+
+.contacto__p {
+    text-align: center;
+}

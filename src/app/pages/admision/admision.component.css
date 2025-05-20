@@ -1,0 +1,21 @@
+.req-academy{
+
+}
+
+.req-academy__container{
+    display: flex;
+    gap: 20px;
+}
+
+.req-academy__content{
+    width: 60%;
+}
+
+.req-academy__image{
+    width: 40%;
+    
+}
+
+.contact{
+    background-color: #f6f6f6;
+}

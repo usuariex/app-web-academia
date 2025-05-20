@@ -1,0 +1,32 @@
+.whatsaap {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+}
+
+.whatsaap__link {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 60px;
+  height: 60px;
+
+  background-color: #25D366;
+  font-size: 40px;
+  padding: 1px;
+  border-radius: 50%;
+  box-shadow: 2px 2px 10px rgba(0, 0, 0, 0.2);
+}
+
+.whatsaap__icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  max-height: max-content;
+}
+
+.whatsaap__link:hover {
+  transform: scale(1.1);
+  transition: 0.3s ease-in-out;
+}

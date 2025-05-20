@@ -1,0 +1,26 @@
+:host{
+    display: flex;
+    justify-content: center;
+    text-align: center;
+    margin-top: 60px;
+}
+
+.main__btn {
+    display: flex;
+    justify-content: space-between;
+    
+    color: var(--secondary-color);
+    font-size: 1.3rem;
+    font-weight: 600;
+    padding: 10px 50px;
+    gap: 20px;
+    min-width: max-content;
+
+    border: 1px solid var(--secondary-color);
+    border-radius: 8px;
+}
+
+.main__btn:hover {
+    color: #eff4ff;
+    background-color: var(--secondary-color);
+}

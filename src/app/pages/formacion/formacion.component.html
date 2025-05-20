@@ -1,0 +1,114 @@
+<section class="hero">
+	<div class="her__conteinter-image">
+		<img class="hero__image" src="/images/nosotros/fondo-hero.jpg" alt="">
+	</div>
+	<div class="">
+		<h3 class="hero__title">frase presuasiva que ira sobre la imagen</h3>
+	</div>
+</section>
+
+<div class="formacion">
+	<div class="formacion__conteiner container">
+		<div class="sidebar">
+			<div class="sidebar__list">
+				<ul class="sidebar__items">
+					<li class="sidebar__item"><a class="sidebar__link" (click)="changeOption(1)">Descripcion
+							formacion</a>
+					</li>
+					<li class="sidebar__item"><a class="sidebar__link" (click)="changeOption(2)">Preparacion
+							academica</a></li>
+					<li class="sidebar__item"><a class="sidebar__link" (click)="changeOption(3)">Preparacion fisica</a>
+					</li>
+					<li class="sidebar__item"><a class="sidebar__link" (click)="changeOption(4)">Desarrollo Integral</a>
+					</li>
+					<li class="sidebar__item"><a class="sidebar__link" (click)="changeOption(5)">Evaluaciones</a>
+					</li>
+				</ul>
+			</div>
+		</div>
+
+		<div class="content">
+			<div class="content__box">
+				<div class="content__section" *ngIf="selectedOption === 1">
+					<h3 class="content__title">¿Porque debo prepararme en morales?</h3>
+					<p class="content__text">En nuestra academia recibirás una formación completa que combina
+						preparación física intensiva, desarrollo académico y orientación personalizada. Te brindamos las
+						herramientas necesarias para superar este desafío con confianza, apoyándote en cada paso de tu
+						camino. Nos enfocamos en brindarte las herramientas necasarias par tu ingreso.</p>
+				</div>
+
+				<div class="content__section" *ngIf="selectedOption === 2">
+					<h3 class="content__title">Preparacion academica</h3>
+					<p class="content__text">formación académica integral que cubre los conocimientos teóricos y
+						prácticos esenciales para tu ingreso prepolicial. Desde materias clave hasta estrategias para
+						resolver exámenes, nuestro enfoque pedagógico te prepara para superar los retos intelectuales
+						con confianza y éxito</p>
+					<ul>
+						<li>Geometría</li>
+						<li>Trigonometria</li>
+						<li>Álgebra</li>
+						<li>Aritmética</li>
+						<li>Física</li>
+						<li>Química</li>
+						<li>Historia del Perú</li>
+						<li>Geografia del peru</li>
+						<li>Lenguaje</li>
+						<li>Raz Matemattico</li>
+						<li>Raz Logico</li>
+						<li>Anatomia</li>
+						<li>Ecologia</li>
+						<li> Raz verbal</li>
+						<li>Literatura</li>
+						<li>Ed civica</li>
+						<li>Filosofia</li>
+						<li>Zoologia</li>
+						<li>Botanica</li>
+					</ul>
+				</div>
+
+				<div class="content__section" *ngIf="selectedOption === 3">
+					<h3 class="content__title">Preparacion física</h3>
+					<p class="content__text">Nuestro programa de preparación física está diseñado para desarrollar tu
+						fuerza, resistencia y habilidades motrices, asegurando que cumplas con las exigentes pruebas
+						físicas del ingreso prepolicial. Con entrenamientos personalizados y supervisados, te ayudaremos
+						a alcanzar el máximo rendimiento y la condición física necesaria para destacar en cada
+						evaluación.</p>
+					<ul>
+						<li>Instruccion premilitar policial</li>
+						<li>100m planos</li>
+						<li>1000m planos</li>
+						<li>Natacion 25m</li>
+						<li>Flexion de brasos</li>
+						<li>FLexion abdominal</li>
+					</ul>
+				</div>
+				<div class="content__section" *ngIf="selectedOption === 4">
+					<h3 class="content__title">Desarrollo Integral</h3>
+					<img src="images/main/prep-espiritual.jpg" alt="">
+					<p class="content__text">Nuestro programa de preparación física está diseñado para desarrollar tu
+						fuerza, resistencia y habilidades motrices, asegurando que cumplas con las exigentes pruebas
+						físicas del ingreso prepolicial. Con entrenamientos personalizados y supervisados, te ayudaremos
+						a alcanzar el máximo rendimiento y la condición física necesaria para destacar en cada
+						evaluación.</p>
+					<ul>
+						<li>Charlas de motivacion</li>
+						<li>formacion en valores</li>
+					</ul>
+				</div>
+				<div class="content__section" *ngIf="selectedOption === 5">
+					<h3 class="content__title">Evaluaciones</h3>
+					<p class="content__text">Realizamos evaluaciones para medir tus habilidades físicas, conocimientos
+						académicos y aptitudes psicológicas. Su importancia radica en identificar áreas de mejora y
+						potenciar tu desarrollo integral, garantizando que estés preparado para los desafíos del proceso
+						de selección.</p>
+					<ul>
+						<li>Simulacros semanales.</li>
+						<li>examen de logros .academicos</li>
+					</ul>
+				</div>
+			</div>
+		</div>
+	</div>
+
+	<div ca></div>
+</div>

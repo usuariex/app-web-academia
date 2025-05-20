@@ -1,0 +1,27 @@
+<div class="form">
+	<h3 class="form__title">¡Regístrate aqui!</h3>
+	<p class="form-frase">Da el paso mas importante hacia tu fututo.</p>
+	<form class="form__body" [formGroup]="form" (submit)="handleSubmit()">
+		<fieldset class="form__fieldset">
+				<input class="form__input" id="nombre" type="text" placeholder=" " formControlName="nombre">
+				<label class="form__label" for="nombre">Nombre</label>
+		</fieldset>
+		<fieldset class="form__fieldset">
+			<input class="form__input" id="apellido" type="text" placeholder=" " formControlName="apellido">
+			<label class="form__label" for="apellido">Apellido</label>
+		</fieldset>
+		<fieldset class="form__fieldset">
+			<input class="form__input" id="correo" type="email" placeholder=" " formControlName="correo">
+			<label class="form__label" for="correo">Correo</label>
+		</fieldset>
+		<fieldset class="form__fieldset">
+			<input class="form__input" id="telefono" type="text" placeholder=" " formControlName="telefono">
+			<label class="form__label" for="telefono">Telefono</label>
+		</fieldset>
+		<fieldset class="form__fieldset">
+			<label class="form__label">Mensaje</label>
+			<textarea class="form__textarea" formControlName="mensaje"></textarea>
+		</fieldset>
+		<button class="form__button">Enviar</button>
+	</form>
+</div>
