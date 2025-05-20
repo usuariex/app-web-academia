@@ -4,10 +4,10 @@ import { Component } from '@angular/core';
 @Component({
   selector: 'app-formacion',
   imports: [NgIf],
-  templateUrl: './formacion.component.html',
-  styleUrl: './formacion.component.css'
+  templateUrl: './study-plan.component.html',
+  styleUrl: './study-plan.component.css'
 })
-export class FormacionComponent {
+export class StudyPlanComponent {
   selectedOption:number = 1; 
 
   changeOption(option: number) {

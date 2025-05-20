@@ -1,6 +1,6 @@
 import { ComponentFixture, TestBed } from '@angular/core/testing';
 
-import { AdmisionComponent } from './admision.component';
+import { AdmisionComponent } from './admission.component';
 
 describe('AdmisionComponent', () => {
   let component: AdmisionComponent;

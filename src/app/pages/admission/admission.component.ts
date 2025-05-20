@@ -5,9 +5,9 @@ import { faFilePdf } from '@fortawesome/free-regular-svg-icons';
 @Component({
   selector: 'app-admision',
   imports: [FontAwesomeModule],
-  templateUrl: './admision.component.html',
-  styleUrl: './admision.component.css'
+  templateUrl: './admission.component.html',
+  styleUrl: './admission.component.css'
 })
-export class AdmisionComponent {
+export class AdmissionComponent {
   iconopdf = faFilePdf;
 }
