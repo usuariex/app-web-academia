@@ -43,7 +43,7 @@
 	display: flex;
 }
 
-.header__nav{
+.header__nav {
 	display: flex;
 	justify-content: space-around;
 	align-items: center;
@@ -64,7 +64,7 @@
 
 }
 
-.header__link{
+.header__link {
 
 	color: var(--primary-color);
 	font-size: 1.1rem;
@@ -73,12 +73,12 @@
 }
 
 
-.header__link:hover{
+.header__link:hover {
 	color: rgb(0, 179, 219);
 }
 
 
-.header__btn{
+.header__btn {
 	display: flex;
 	justify-content: center;
 	align-items: center;
@@ -86,7 +86,7 @@
 	margin-left: 5px;
 }
 
-.header__btn-link{
+.header__btn-link {
 	padding: 10px 24px;
 	border-radius: 8px;
 	background-color: var(--secondary-color);
@@ -95,10 +95,55 @@
 }
 
 
- .header__btn-link:hover{
+.header__btn-link:hover {
 
 	border: 1px solid #0096c0;
 	background-color: white;
 	color: #0096c0;
 	cursor: pointer;
-} 
+}
+
+
+
+/* Formulario flotante */
+.layer {
+	position: fixed;
+	top: 0;
+	left: 0;
+	width: 100vw;
+	height: 100vh;
+	background: rgba(50, 50, 50, 0.5);
+	backdrop-filter: blur(0.2px);
+	z-index: 998;
+}
+
+.form-flotante{
+	position: fixed;
+	top: 50%;
+	left: 50%;
+	transform: translate(-50%, -50%);
+	z-index: 999;
+}
+
+
+.form-flotante__conteiner {
+	height: max-content;
+	width: max-content;
+	position: relative;
+}
+
+.form-flotante__conteiner fa-icon {
+	position: absolute;
+	top: 13px;
+	right: 13px;
+	font-size: 25px;
+	padding: 2px;
+	color: rgb(50, 50, 50);
+}
+
+.form-flotante__conteiner fa-icon:hover {
+	cursor: pointer;
+}
+
+
+

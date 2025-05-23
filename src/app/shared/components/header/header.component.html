@@ -11,14 +11,25 @@
         <ul class="header__menu">
           <li class="header__menu-item"><a class="header__link" routerLink="/home">Inicio</a></li>
           <li class="header__menu-item"><a class="header__link" routerLink="/about">Nosotros</a></li>
-          <li class="header__menu-item"><a class="header__link" routerLink="/admision">Admision</a></li>
-          <li class="header__menu-item"><a class="header__link" routerLink="/formacion-academica">Propuesta academica</a></li>
-          <li class="header__menu-item"><a class="header__link" >Blog Informativo</a></li>
+          <li class="header__menu-item"><a class="header__link" routerLink="/admission">Admision</a></li>
+          <li class="header__menu-item"><a class="header__link" routerLink="/study-plan">Propuesta
+              academica</a></li>
+          <li class="header__menu-item"><a class="header__link">Blog Informativo</a></li>
         </ul>
       </nav>
       <div class="header__btn">
-        <a class="header__btn-link">Postula aquí</a>
+        <a (click)="formService.toggleForm()" class="header__btn-link">Postula aquí</a>
       </div>
     </div>
+  </div>
+
+
+  <div *ngIf="formService.showForm" class="layer" (click)="formService.toggleForm()"></div>
+  <div class="form-flotante" *ngIf="formService.showForm">
+    <div class="form-flotante__conteiner">
+      <fa-icon [icon]="iconService.iClose" (click)="formService.toggleForm()"></fa-icon>
+      <ac-form></ac-form>
+    </div>
+
   </div>
 </header>

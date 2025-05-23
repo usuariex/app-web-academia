@@ -28,7 +28,7 @@ a {
   text-decoration: none;
 }
 
-a{
+a {
   color: inherit;
 }
 
@@ -55,17 +55,17 @@ li {
 
 /* form,
 label,
-select,
-button, */
+select,*/
+button, 
 input,
 textarea {
   font-family: inherit;
   font-size: inherit;
   background-color: transparent;
   outline: none;
-
-  /*  display: block;
   color: inherit;
+  /*  display: block;
+  
   hyphens: auto;
   appearance: none; */
 }

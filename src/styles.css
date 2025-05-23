@@ -3,7 +3,7 @@
 :root {
   --primary-color: #22396d /* #273E74 */;
   --secondary-color: #01BDF1;
-  --acento-color: #8D272C;
+  --accent-color: #8D272C;
 }
 
 h2{
@@ -21,7 +21,9 @@ body{
   font-size: 1.05rem;
 }
 
-
+body.no-scroll {
+  overflow: hidden;
+}
 
 
 @media (min-width: 768px) {

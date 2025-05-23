@@ -1,18 +1,122 @@
-
-.req-academy__container{
+.req-academy__container {
     display: flex;
-    gap: 20px;
+    gap: 30px;
 }
 
-.req-academy__content{
+.req-academy__content {
     width: 60%;
 }
 
-.req-academy__image{
-    width: 40%;
-    
+.req-academy__steps-title {
+    margin-top: 20px
 }
 
-.contact{
+.req-academy__content span {
+    display: block;
+    color: rgb(107, 107, 107);
+    font-weight: 700;
+    font-size: 20px;
+    margin-bottom: 10px;
+}
+
+.req-academy__step {
+    list-style: disc;
+    list-style-position: inside;
+    color: #000;
+    margin-bottom: 7px;
+}
+
+.req-academy__image {
+    width: 40%;
+
+}
+
+
+/* CONTACTO */
+.contact {
     background-color: #f6f6f6;
+}
+
+.contact__container {
+    text-align: center;
+}
+
+.contact__title {
+    color: var(--secondary-color);
+}
+
+.contact__buttons {
+    display: flex;
+    justify-content: center;
+    margin-top: 20px;
+    color: white;
+}
+
+.contact__button {
+
+    display: flex;
+    align-items: center;
+    gap: 5px;
+
+    padding: 10px 75px;
+    font-size: 22px;
+    font-weight: 700;
+    border-radius: 15px;
+}
+
+
+.contact__button--call {
+    margin-right: 30px;
+    background-color: var(--primary-color);
+}
+
+.contact__button--call fa-icon {
+    font-size: 22px;
+}
+
+.contact__button--message {
+    background-color: #25D366;
+}
+
+.contact__button--message fa-icon {
+    font-size: 25px;
+}
+
+
+.req-pnp__body {
+    display: flex;
+    gap: 80px;
+    padding-right: 100px;
+}
+
+.req-pnp__cta{
+    margin-top: 20px;
+    font-weight: 500;
+    font-size: 25px;
+}
+
+.req-pnp__cta span{
+    color: var(--secondary-color);
+    font-weight: 700;
+    font-size: 28px;
+}
+
+.req-pnp__icon-conteiner {
+    text-align: center;
+}
+
+
+.req-pnp__icon-conteiner fa-icon {
+    font-size: 40px;
+    color: var(--accent-color);
+}
+
+.req-pnp__icon-conteiner {
+    color: #b00e17;
+    font-weight: 700;
+}
+
+.req-pnp__icon-conteiner:hover {
+    text-decoration: underline;
+    cursor: pointer;
 }

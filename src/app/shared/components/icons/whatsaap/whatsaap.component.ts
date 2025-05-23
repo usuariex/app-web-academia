@@ -1,6 +1,6 @@
 import { Component } from '@angular/core';
 import { FontAwesomeModule } from '@fortawesome/angular-fontawesome';
-import {faWhatsapp} from '@fortawesome/free-brands-svg-icons';
+import { IconsService } from '../../../../services/icons.service';
 
 @Component({
   selector: 'ac-whatsaap',
@@ -9,5 +9,7 @@ import {faWhatsapp} from '@fortawesome/free-brands-svg-icons';
   styleUrl: './whatsaap.component.css'
 })
 export class WhatsaapComponent {
-  fawhatsaap = faWhatsapp;
+  constructor(public IconService: IconsService){
+
+  }
 }

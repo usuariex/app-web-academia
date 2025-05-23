@@ -1,6 +1,7 @@
 .form{
     margin: 0px auto;
     max-width: 380px;
+    min-width: 400px;
     background-color: #ffffff;
     padding: 50px 30px;
     border-radius: 10px;

@@ -1,45 +1,54 @@
 <section class="hero">
-	<div class="her__conteinter-image">
-		<img class="hero__image" src="/images/nosotros/fondo-hero.jpg" alt="">
+	<div>
+		<img src="/images/nosotros/fondo-hero.jpg" alt="">
 	</div>
-	<div class="">
-		<h3 class="hero__title">frase presuasiva que ira sobre la imagen</h3>
+	<div class="hero__title-container">
+		<h1 class="hero__title container">frase presuasiva que ira sobre la imagen</h1>
 	</div>
 </section>
 
 <div class="formacion">
 	<div class="formacion__conteiner container">
-		<div class="sidebar">
-			<div class="sidebar__list">
-				<ul class="sidebar__items">
-					<li class="sidebar__item"><a class="sidebar__link" (click)="changeOption(1)">Descripcion
-							formacion</a>
-					</li>
-					<li class="sidebar__item"><a class="sidebar__link" (click)="changeOption(2)">Preparacion
-							academica</a></li>
-					<li class="sidebar__item"><a class="sidebar__link" (click)="changeOption(3)">Preparacion fisica</a>
-					</li>
-					<li class="sidebar__item"><a class="sidebar__link" (click)="changeOption(4)">Desarrollo Integral</a>
-					</li>
-					<li class="sidebar__item"><a class="sidebar__link" (click)="changeOption(5)">Evaluaciones</a>
-					</li>
-				</ul>
-			</div>
+		<div class="toolbar">
+			<ul class="toolbar__list">
+				<li class="toolbar__item">
+					<a class="toolbar__link" [ngClass]="{'xd': selectedOption == 1, 'claseActiva': selectedOption === 1}"
+						(click)="changeOption(1)">Descripcion
+						formacion</a>
+				</li>
+				<li class="toolbar__item">
+					<a class="toolbar__link" [ngClass]="{'xd': selectedOption === 2, 'claseActiva': selectedOption === 2}"
+						(click)="changeOption(2)">Preparacion
+						academica</a>
+				</li>
+				<li class="toolbar__item">
+					<a class="toolbar__link" [ngClass]="{'xd': selectedOption === 3 , 'claseActiva': selectedOption === 3}"
+						(click)="changeOption(3)">Preparacion fisica</a>
+				</li>
+				<li class="toolbar__item">
+					<a class="toolbar__link" [ngClass]="{'xd': selectedOption === 4, 'claseActiva': selectedOption === 4}"
+						(click)="changeOption(4)">Desarrollo Integral</a>
+				</li>
+				<li class="toolbar__item">
+					<a class="toolbar__link" [ngClass]="{'xd': selectedOption === 5, 'claseActiva': selectedOption === 5}"
+						(click)="changeOption(5)">Evaluaciones</a>
+				</li>
+			</ul>
 		</div>
 
 		<div class="content">
 			<div class="content__box">
 				<div class="content__section" *ngIf="selectedOption === 1">
-					<h3 class="content__title">¿Porque debo prepararme en morales?</h3>
-					<p class="content__text">En nuestra academia recibirás una formación completa que combina
+					<h2>¿Porque debo prepararme en morales?</h2>
+					<p>En nuestra academia recibirás una formación completa que combina
 						preparación física intensiva, desarrollo académico y orientación personalizada. Te brindamos las
 						herramientas necesarias para superar este desafío con confianza, apoyándote en cada paso de tu
 						camino. Nos enfocamos en brindarte las herramientas necasarias par tu ingreso.</p>
 				</div>
 
 				<div class="content__section" *ngIf="selectedOption === 2">
-					<h3 class="content__title">Preparacion academica</h3>
-					<p class="content__text">formación académica integral que cubre los conocimientos teóricos y
+					<h2>Preparacion academica</h2>
+					<p>formación académica integral que cubre los conocimientos teóricos y
 						prácticos esenciales para tu ingreso prepolicial. Desde materias clave hasta estrategias para
 						resolver exámenes, nuestro enfoque pedagógico te prepara para superar los retos intelectuales
 						con confianza y éxito</p>
@@ -67,8 +76,8 @@
 				</div>
 
 				<div class="content__section" *ngIf="selectedOption === 3">
-					<h3 class="content__title">Preparacion física</h3>
-					<p class="content__text">Nuestro programa de preparación física está diseñado para desarrollar tu
+					<h2>Preparacion física</h2>
+					<p>Nuestro programa de preparación física está diseñado para desarrollar tu
 						fuerza, resistencia y habilidades motrices, asegurando que cumplas con las exigentes pruebas
 						físicas del ingreso prepolicial. Con entrenamientos personalizados y supervisados, te ayudaremos
 						a alcanzar el máximo rendimiento y la condición física necesaria para destacar en cada
@@ -82,10 +91,10 @@
 						<li>FLexion abdominal</li>
 					</ul>
 				</div>
-				<div class="content__section" *ngIf="selectedOption === 4">
-					<h3 class="content__title">Desarrollo Integral</h3>
-					<img src="images/main/prep-espiritual.jpg" alt="">
-					<p class="content__text">Nuestro programa de preparación física está diseñado para desarrollar tu
+				<div class="content__section content__section--personal-growth" *ngIf="selectedOption === 4">
+					<h2>Desarrollo Integral</h2>
+					<img class="content__image" src="images/main/prep-espiritual.jpg" alt="">
+					<p>Nuestro programa de preparación física está diseñado para desarrollar tu
 						fuerza, resistencia y habilidades motrices, asegurando que cumplas con las exigentes pruebas
 						físicas del ingreso prepolicial. Con entrenamientos personalizados y supervisados, te ayudaremos
 						a alcanzar el máximo rendimiento y la condición física necesaria para destacar en cada
@@ -96,8 +105,8 @@
 					</ul>
 				</div>
 				<div class="content__section" *ngIf="selectedOption === 5">
-					<h3 class="content__title">Evaluaciones</h3>
-					<p class="content__text">Realizamos evaluaciones para medir tus habilidades físicas, conocimientos
+					<h2>Evaluaciones</h2>
+					<p>Realizamos evaluaciones para medir tus habilidades físicas, conocimientos
 						académicos y aptitudes psicológicas. Su importancia radica en identificar áreas de mejora y
 						potenciar tu desarrollo integral, garantizando que estés preparado para los desafíos del proceso
 						de selección.</p>
@@ -107,6 +116,7 @@
 					</ul>
 				</div>
 			</div>
+			<ac-form></ac-form>
 		</div>
 	</div>
 

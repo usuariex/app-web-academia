@@ -1,32 +1,44 @@
 <section class="hero">
-	<div class="her__conteinter-image">
-		<img class="hero__image" src="/images/nosotros/fondo-hero.jpg" alt="">
+	<div>
+		<img src="/images/nosotros/fondo-hero.jpg" alt="">
 	</div>
-	<div class="">
-		<h3 class="hero__title">frase motivacion y presuasiva</h3>
+	<div class="hero__title-container ">
+		<h1 class="hero__title container">ACADEMIA MORALES</h1>
 	</div>
 </section>
 
 <div class="about">
 	<div class="about__conteiner container">
 		<div class="sidebar">
-			<div class="sidebar__list">
-				<ul class="sidebar__items">
-					<li class="sidebar__item"><a class="sidebar__link" (click)="changeOption(1)">Presentación</a>
-					</li>
-					<li class="sidebar__item"><a class="sidebar__link" (click)="changeOption(2)">Historia</a></li>
-					<li class="sidebar__item"><a class="sidebar__link" (click)="changeOption(3)">Filosofía</a></li>
-					<li class="sidebar__item"><a class="sidebar__link" (click)="changeOption(4)">Misión y Visión</a>
-					</li>
-				</ul>
-			</div>
+			<ul class="sidebar__items">
+				<li class="sidebar__item" (click)="changeOption(1)">
+					<a class="sidebar__link" [ngClass]="{'active': selectedOption === 1}">Presentación
+						<fa-icon [icon]="facheck" [ngClass]="{'visible': selectedOption === 1}"></fa-icon>
+					</a>
+				</li>
+				<li class="sidebar__item" (click)="changeOption(2)">
+					<a class="sidebar__link" [ngClass]="{'active': selectedOption === 2}">Historia
+						<fa-icon [icon]="facheck" [ngClass]="{'visible': selectedOption === 2}"></fa-icon>
+					</a>
+				</li>
+				<li class="sidebar__item" (click)="changeOption(3)">
+					<a class="sidebar__link" [ngClass]="{'active': selectedOption === 3}">Filosofía
+						<fa-icon [icon]="facheck" [ngClass]="{'visible': selectedOption === 3}"></fa-icon>
+					</a>
+				</li>
+				<li class="sidebar__item" (click)="changeOption(4)">
+					<a class="sidebar__link" [ngClass]="{'active': selectedOption === 4}">Misión y Visión
+						<fa-icon [icon]="facheck" [ngClass]="{'visible': selectedOption === 4}"></fa-icon>
+					</a>
+				</li>
+			</ul>
 		</div>
 
 		<div class="content">
 			<div class="content__box">
 				<div class="content__section" *ngIf="selectedOption === 1">
-					<h3 class="content__title">¿Quiénes somos?</h3>
-					<p class="content__text">En academia Morales, nos dedicamos a formar a los futuros líderes de las
+					<h2>¿Quiénes somos?</h2>
+					<p>En academia Morales, nos dedicamos a formar a los futuros líderes de las
 						fuerzas del orden. Nuestra academia ofrece una preparación integral que combina rigor académico,
 						entrenamiento físico y desarrollo de habilidades interpersonales. Con un enfoque en la
 						excelencia y el compromiso, preparamos a nuestros cadetes para enfrentar los desafíos de la
@@ -34,8 +46,8 @@
 				</div>
 
 				<div class="content__section" *ngIf="selectedOption === 2">
-					<h3 class="content__title">Historia</h3>
-					<p class="content__text">Lorem ipsum dolor sit amet consectetur adipisicing elit Lorem ipsum, dolor
+					<h2>Historia</h2>
+					<p>Lorem ipsum dolor sit amet consectetur adipisicing elit Lorem ipsum, dolor
 						sit amet consectetur adipisicing elit. Dignissimos dolorum omnis harum iusto, fuga minima velit
 						doloremque soluta, facere sed alias quos natus cupiditate sequi impedit aspernatur dolor cum
 						maiores Lorem ipsum dolor sit, amet consectetur adipisicing elit. Quod atque nobis labore
@@ -44,8 +56,8 @@
 				</div>
 
 				<div class="content__section" *ngIf="selectedOption === 3">
-					<h3 class="content__title">Formando policías con ética y compromiso.</h3>
-					<p class="content__text">En academia morales, formamos a futuros agentes de policía comprometidos
+					<h2>Formando policías con ética y compromiso.</h2>
+					<p>En academia morales, formamos a futuros agentes de policía comprometidos
 						con la justicia, la ética y el servicio a la comunidad. Creemos que un policía debe ser un
 						líder, un modelo a seguir y un protector de los derechos civiles.
 						Nuestros programas combinan educación técnica rigurosa con el desarrollo de habilidades
@@ -54,54 +66,55 @@
 				</div>
 
 				<div class="content__section" *ngIf="selectedOption === 4">
+					<h2>Misión y Visión</h2>
 					<div class="content__mission-vision">
 						<div class="content__mission">
-							<h6 class="content__subtitle">Misión</h6>
-							<p class="content__text">Nuestra misión es proporcionar una educación y entrenamiento de
+							<h4 class="content__subtitle">Misión</h4>
+							<p>Nuestra misión es proporcionar una educación y entrenamiento de
 								alta calidad a quienes aspiran a servir y proteger a nuestras comunidades. Nos
 								esforzamos por inculcar los principios de justicia, ética y responsabilidad en nuestros
 								cadetes</p>
 						</div>
 						<div class="content__vision">
-							<h6 class="content__subtitle">Visión</h6>
-							<p class="content__text">Nuestra misión es proporcionar una educación y entrenamiento de
+							<h4 class="content__subtitle">Visión</h4>
+							<p>Nuestra misión es proporcionar una educación y entrenamiento de
 								alta calidad a quienes aspiran a servir y proteger a nuestras comunidades. Nos
 								esforzamos por inculcar los principios de justicia, ética y responsabilidad en nuestros
 								cadetes
 							</p>
 						</div>
 					</div>
-					<h5 class="content__values-title">Nuestros valores</h5>
+					<h3 >Nuestros valores</h3>
 					<div class="content__values">
 						<div class="content__value">
 							<span class="content__value-name">Integridad</span>
-							<p class="content__value-text">Actuamos con honestidad y transparencia en todas nuestras
+							<p>Actuamos con honestidad y transparencia en todas nuestras
 								acciones, manteniendo los más altos estándares éticos.</p>
 						</div>
 						<div class="content__value">
 							<span class="content__value-name">Compromiso</span>
-							<p class="content__value-text">Estamos dedicados a la formación y desarrollo continuo de
+							<p>Estamos dedicados a la formación y desarrollo continuo de
 								nuestros cadetes, asegurando que estén preparados para servir con excelencia.</p>
 						</div>
 						<div class="content__value">
 							<span class="content__value-name">Disciplina</span>
-							<p class="content__value-text">Fomentamos una cultura de disciplina y autocontrol, esencial
+							<p>Fomentamos una cultura de disciplina y autocontrol, esencial
 								para el desempeño efectivo en el ámbito policial.</p>
 						</div>
 						<div class="content__value">
 							<span class="content__value-name">Respeto</span>
-							<p class="content__value-text">Valoramos y respetamos a todas las personas, promoviendo un
+							<p>Valoramos y respetamos a todas las personas, promoviendo un
 								ambiente inclusivo y de apoyo tanto dentro como fuera de la academia.</p>
 						</div>
 						<div class="content__value">
 							<span class="content__value-name">Profesionalismo</span>
-							<p class="content__value-text">Mantenemos un nivel de profesionalismo en todos los aspectos
+							<p>Mantenemos un nivel de profesionalismo en todos los aspectos
 								de nuestra formación, preparando a nuestros cadetes para enfrentar los desafíos con
 								competencia y responsabilidad.</p>
 						</div>
 						<div class="content__value">
 							<span class="content__value-name">Trabajo en Equipo</span>
-							<p class="content__value-text">Creemos en la colaboración y el apoyo mutuo, reconociendo que
+							<p>Creemos en la colaboración y el apoyo mutuo, reconociendo que
 								el trabajo en equipo es fundamental para el éxito en las fuerzas del orden.</p>
 						</div>
 					</div>

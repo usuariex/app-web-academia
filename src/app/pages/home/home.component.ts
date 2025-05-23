@@ -47,7 +47,7 @@ export class HomeComponent implements OnInit, OnDestroy {
         this.nextSlide();
       }, 3000);
     }
-  }
+  } 
 
   ngOnDestroy() {
     if (this.timeoutId) {

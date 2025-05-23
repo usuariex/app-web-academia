@@ -1,7 +1,6 @@
 import { Component } from '@angular/core';
 import { FontAwesomeModule } from '@fortawesome/angular-fontawesome';
-import { faFilePdf } from '@fortawesome/free-regular-svg-icons';
-
+import { IconsService } from '../../services/icons.service';
 @Component({
   selector: 'app-admision',
   imports: [FontAwesomeModule],
@@ -9,5 +8,7 @@ import { faFilePdf } from '@fortawesome/free-regular-svg-icons';
   styleUrl: './admission.component.css'
 })
 export class AdmissionComponent {
-  iconopdf = faFilePdf;
+  constructor(public iconService: IconsService ){
+
+  }
 }

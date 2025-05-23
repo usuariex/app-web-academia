@@ -1,7 +1,8 @@
 import { Component } from '@angular/core';
 import { FontAwesomeModule } from '@fortawesome/angular-fontawesome';
-import {faPhone, faAt} from '@fortawesome/free-solid-svg-icons'; 
-import { faFacebook, faTiktok, faInstagram, faWhatsapp } from '@fortawesome/free-brands-svg-icons';
+import {faAt} from '@fortawesome/free-solid-svg-icons'; 
+import { faFacebook, faTiktok, faInstagram} from '@fortawesome/free-brands-svg-icons';
+import { IconsService } from '../../../services/icons.service';
 @Component({
   selector: 'ac-footer',
   imports: [FontAwesomeModule],
@@ -10,12 +11,13 @@ import { faFacebook, faTiktok, faInstagram, faWhatsapp } from '@fortawesome/free
 })
 export class FooterComponent {
 
-  faphone = faPhone;
   email = faAt;
-
   facebook = faFacebook;
   tictok = faTiktok;
   instagram = faInstagram;
-  whatsapp = faWhatsapp;
+
+   constructor(public iconService: IconsService){
+
+   }
 
 }
