@@ -46,10 +46,8 @@
     justify-content: start;
 }
 
-.main__card img {
+.main__card-image {
     width: 50%;
-    border-radius: 5px;
-
 }
 
 .main__card-content {
@@ -65,10 +63,24 @@
 
 }
 
+.main__card-title{
+    font-family: "Helvetica", Sans-serif;
+  font-size: 25px;
+  font-weight: 700;
+  line-height: 36px;
+  color: #041E42;
+}
+
 .main__links{
     color: var(--secondary-color);
 
 }
+
+.main__links:hover{
+    cursor: pointer;
+
+}
+
 .main__seeMore {
     margin-right: 20px;
     font-weight: 600;
@@ -151,6 +163,22 @@
     justify-content: center;
     gap: 20px;
     padding: 60px 0;
+}
+
+.contacto__mensaje-registro{
+ background-color: rgba(4, 107, 191, 0.8);
+ align-self: center;
+ padding: 50px 20px;
+ color: white;
+height: 300px
+}
+
+.contacto__tittle{
+    color: white;
+}
+
+.contacto__tittle span{
+    color: var(--primary-color);
 }
 
 .contacto__p {

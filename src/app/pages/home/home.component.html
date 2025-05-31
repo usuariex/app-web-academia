@@ -1,8 +1,8 @@
 <section class="slider">
   <div class="slider__container">
-    <fa-icon class="slider__btn-left" (click)="prevSlide()" [icon]="faChevronLeft"></fa-icon>
+    <fa-icon class="slider__btn-left" (click)="prevSlide()" [icon]="iconsSvc.iChevronLeft"></fa-icon>
     <img class="slider__image" [src]="currentImage()" alt="Imagen del slider" />
-    <fa-icon class="slider__btn-right" (click)="nextSlide()" [icon]="faChevronRight"></fa-icon>
+    <fa-icon class="slider__btn-right" (click)="nextSlide()" [icon]="iconsSvc.iChevronRight"></fa-icon>
   </div>
 </section>
 
@@ -11,16 +11,18 @@
   <section class="main__section container">
     <h2>Preparate en Academia Morales</h2>
     <div class="main__card">
-      <img src="/images/main/prep-academica.jpg" alt="">
+      <div class="main__card-image">
+        <img src="/images/main/prep-academica.jpg" alt="">
+      </div>
       <div class="main__card-content">
-        <h3 class="main__card-title">Formacion Academica</h3>
+        <h3 class="main__card-title">Formacion academica</h3>
         <p class="main__card-text">En la academia premilitar se abordan disciplinas clave como matemáticas, ciencias,
           historia y comunicación, fortaleciendo el razonamiento lógico y verbal. Cada área de estudio está diseñada
           para desarrollar habilidades críticas y un conocimiento integral, esenciales para enfrentar los desafíos</p>
-        <div class="main__container-btn">
-          <a class="main__links" routerLink="/study-plan" >
+        <div (click)="UpdSectionSvc.goTo('studyPlan', 1)" class="main__container-btn">
+          <a class="main__links">
             <span class="main__seeMore">Ver mas</span>
-            <fa-icon [icon]="faarrowright"></fa-icon>
+            <fa-icon [icon]="iconsSvc.iarrowright"></fa-icon>
           </a>
         </div>
       </div>
@@ -32,31 +34,36 @@
           resistencia, la fuerza y la disciplina. Cada entrenamiento está diseñado para optimizar el rendimiento físico
           y mental, asegurando una preparación integral que permita enfrentar los desafíos con determinación y
           confianza.</p>
-        <div class="main__container-btn">
-          <a class="main__links" href="">
+        <div (click)="UpdSectionSvc.goTo('studyPlan', 2)" class="main__container-btn">
+          <a class="main__links">
             <span class="main__seeMore">Ver mas</span>
-            <fa-icon [icon]="faarrowright"></fa-icon>
+            <fa-icon [icon]="iconsSvc.iarrowright"></fa-icon>
           </a>
         </div>
       </div>
-      <img src="/images/main/prep-fisica.jpg" alt="">
+      <div class="main__card-image">
+        <img src="/images/main/prep-fisica.jpg" alt="">
+      </div>
     </div>
+    
     <div class="main__card">
-      <img src="/images/main/prep-espiritual.jpg" alt="">
+      <div class="main__card-image">
+        <img src="/images/main/prep-espiritual.jpg" alt="">
+      </div>
       <div class="main__card-content">
         <h3 class="main__card-title">Formacion Espiritual</h3>
         <p class="main__card-text">la formación en valores son fundamentales para inspirar liderazgo y compromiso en el
           servicio público. A través del desarrollo espiritual, se fortalece la disciplina, la empatía y la resiliencia,
           formando individuos con propósito y vocación de excelencia</p>
-        <div>
-          <a class="main__links" href="">
+        <div (click)="UpdSectionSvc.goTo('studyPlan', 3)">
+          <a class="main__links">
             <span class="main__seeMore">Ver mas</span>
-            <fa-icon [icon]="faarrowright"></fa-icon>
+            <fa-icon [icon]="iconsSvc.iarrowright"></fa-icon>
           </a>
         </div>
       </div>
     </div>
-    <ac-button-redirect routerLink="/study-plan" [texto]="'Conoce nuestro plan de formacion'"></ac-button-redirect>
+    <ac-button-redirect routerLink="/studyPlan" [texto]="'Conoce nuestro plan de formacion'"></ac-button-redirect>
   </section>
 </main>
 
@@ -92,7 +99,7 @@
         <div class="news__read">Leer</div>
       </a>
     </div>
-    <ac-button-redirect [texto]="'Ver mas publicaciones'" ></ac-button-redirect>
+    <ac-button-redirect [texto]="'Ver mas publicaciones'"></ac-button-redirect>
   </div>
 </section>
 
@@ -100,7 +107,7 @@
 <section class="contacto">
   <div class="contacto__conteiner container">
     <div class='contacto__mensaje-registro'>
-      <h2 class="contacto__tittle">DEJANOS TU INFORMACION</h2>
+      <h2 class="contacto__tittle">¡Obtén más información sobre <br> <span>nuestros programa de formacion!</span></h2>
       <P class="contacto__p">Registra tus datos y un asesor se comunicará contigo <br> para para guirate con el poceso
         de admisión.</P>
     </div>

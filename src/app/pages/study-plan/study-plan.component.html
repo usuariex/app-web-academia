@@ -12,33 +12,32 @@
 		<div class="toolbar">
 			<ul class="toolbar__list">
 				<li class="toolbar__item">
-					<a class="toolbar__link" [ngClass]="{'xd': selectedOption == 1, 'claseActiva': selectedOption === 1}"
-						(click)="changeOption(1)">Descripcion
+					<a class="toolbar__link" [ngClass]="{'xd': selectedOption == 0, 'claseActiva': selectedOption === 0}"
+						(click)="changeOption(0)">Descripcion
 						formacion</a>
 				</li>
 				<li class="toolbar__item">
-					<a class="toolbar__link" [ngClass]="{'xd': selectedOption === 2, 'claseActiva': selectedOption === 2}"
-						(click)="changeOption(2)">Preparacion
-						academica</a>
+					<a class="toolbar__link" [ngClass]="{'xd': selectedOption === 1, 'claseActiva': selectedOption === 1}"
+						(click)="changeOption(1)">Preparacion academica</a>
 				</li>
 				<li class="toolbar__item">
-					<a class="toolbar__link" [ngClass]="{'xd': selectedOption === 3 , 'claseActiva': selectedOption === 3}"
-						(click)="changeOption(3)">Preparacion fisica</a>
+					<a class="toolbar__link" [ngClass]="{'xd': selectedOption === 2 , 'claseActiva': selectedOption === 2}"
+						(click)="changeOption(2)">Preparacion fisica</a>
+				</li>
+				<li class="toolbar__item">
+					<a class="toolbar__link" [ngClass]="{'xd': selectedOption === 3, 'claseActiva': selectedOption === 3}"
+						(click)="changeOption(3)">Desarrollo Integral</a>
 				</li>
 				<li class="toolbar__item">
 					<a class="toolbar__link" [ngClass]="{'xd': selectedOption === 4, 'claseActiva': selectedOption === 4}"
-						(click)="changeOption(4)">Desarrollo Integral</a>
-				</li>
-				<li class="toolbar__item">
-					<a class="toolbar__link" [ngClass]="{'xd': selectedOption === 5, 'claseActiva': selectedOption === 5}"
-						(click)="changeOption(5)">Evaluaciones</a>
+						(click)="changeOption(4)">Evaluaciones</a>
 				</li>
 			</ul>
 		</div>
 
 		<div class="content">
 			<div class="content__box">
-				<div class="content__section" *ngIf="selectedOption === 1">
+				<div class="content__section" *ngIf="selectedOption === 0">
 					<h2>¿Porque debo prepararme en morales?</h2>
 					<p>En nuestra academia recibirás una formación completa que combina
 						preparación física intensiva, desarrollo académico y orientación personalizada. Te brindamos las
@@ -46,7 +45,7 @@
 						camino. Nos enfocamos en brindarte las herramientas necasarias par tu ingreso.</p>
 				</div>
 
-				<div class="content__section" *ngIf="selectedOption === 2">
+				<div class="content__section" *ngIf="selectedOption === 1">
 					<h2>Preparacion academica</h2>
 					<p>formación académica integral que cubre los conocimientos teóricos y
 						prácticos esenciales para tu ingreso prepolicial. Desde materias clave hasta estrategias para
@@ -75,7 +74,7 @@
 					</ul>
 				</div>
 
-				<div class="content__section" *ngIf="selectedOption === 3">
+				<div class="content__section" *ngIf="selectedOption === 2">
 					<h2>Preparacion física</h2>
 					<p>Nuestro programa de preparación física está diseñado para desarrollar tu
 						fuerza, resistencia y habilidades motrices, asegurando que cumplas con las exigentes pruebas
@@ -91,7 +90,7 @@
 						<li>FLexion abdominal</li>
 					</ul>
 				</div>
-				<div class="content__section content__section--personal-growth" *ngIf="selectedOption === 4">
+				<div class="content__section content__section--personal-growth" *ngIf="selectedOption === 3">
 					<h2>Desarrollo Integral</h2>
 					<img class="content__image" src="images/main/prep-espiritual.jpg" alt="">
 					<p>Nuestro programa de preparación física está diseñado para desarrollar tu
@@ -104,7 +103,7 @@
 						<li>formacion en valores</li>
 					</ul>
 				</div>
-				<div class="content__section" *ngIf="selectedOption === 5">
+				<div class="content__section" *ngIf="selectedOption === 4">
 					<h2>Evaluaciones</h2>
 					<p>Realizamos evaluaciones para medir tus habilidades físicas, conocimientos
 						académicos y aptitudes psicológicas. Su importancia radica en identificar áreas de mejora y

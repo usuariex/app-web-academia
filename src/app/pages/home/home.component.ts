@@ -1,26 +1,33 @@
 import { Component, computed, signal, OnInit, OnDestroy } from '@angular/core';
+import { RouterModule} from '@angular/router';
 import { CommonModule } from '@angular/common';
-import { FontAwesomeModule } from '@fortawesome/angular-fontawesome';
-import { faChevronRight, faChevronLeft, faArrowRight } from '@fortawesome/free-solid-svg-icons';
-import { RouterModule } from '@angular/router';
 
+import { FontAwesomeModule } from '@fortawesome/angular-fontawesome';
 import { FormComponent } from "../../shared/components/form/form.component";
 import { buttonRedirectComponent } from "../../ui/button-redirect/button-redirect.component";
+
+import {IconsService} from '../../services/icons.service'
+import {UpdateSectionService} from '../../services/update-section.service'
+
+
+
 
 @Component({
   selector: 'ac-home',
   standalone: true,
-  imports: [FontAwesomeModule, FormComponent, CommonModule, RouterModule, buttonRedirectComponent],
+  imports: [FormComponent, CommonModule, RouterModule, buttonRedirectComponent, FontAwesomeModule],
   templateUrl: './home.component.html',
   styleUrl: './home.component.css'
 })
 
 export class HomeComponent implements OnInit, OnDestroy {
 
-  faChevronLeft = faChevronLeft;
-  faChevronRight = faChevronRight;
-  faarrowright = faArrowRight;
+  constructor(
+    public UpdSectionSvc: UpdateSectionService,
+    public iconsSvc: IconsService) { }
 
+
+/* Manejo del carrucel de imagenes */
   images = signal([
     'images/slider/img1.jpg',
     'images/slider/img2.jpeg',
@@ -32,7 +39,6 @@ export class HomeComponent implements OnInit, OnDestroy {
 
   private timeoutId?: number;
 
-  constructor() { }
 
   ngOnInit() {
     this.startAutoSlide();

@@ -4,7 +4,8 @@ import {HeaderComponent} from './shared/components/header/header.component'
 import { FooterComponent } from './shared/components/footer/footer.component';
 import { WhatsaapComponent } from "./shared/components/icons/whatsaap/whatsaap.component";
 
-import { Router, Event, NavigationEnd } from '@angular/router';
+import { Router, NavigationEnd } from '@angular/router';
+import { ViewportScroller } from '@angular/common';
 
 @Component({
   selector: 'app-root',
@@ -15,10 +16,10 @@ import { Router, Event, NavigationEnd } from '@angular/router';
 export class AppComponent {
   title = 'academia';
 
-  constructor(private router: Router) {
-    this.router.events.subscribe((event: Event) => {
+  constructor(private router: Router, private viewportScroller: ViewportScroller) {
+    this.router.events.subscribe(event => {
       if (event instanceof NavigationEnd) {
-        window.scrollTo(0, 0); // 🚀 Restablece el scroll en cada cambio de ruta
+        this.viewportScroller.scrollToPosition([0, 0]);
       }
     });
   }

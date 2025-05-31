@@ -27,20 +27,21 @@
 }
 
 
-.footer__nav-item>p,
-.footer__admision>p {
+.footer__nav-item > p,
+.footer__admision > p {
     font-size: 1.15rem;
     font-weight: 700;
     margin-bottom: 15px;
 }
 
-.footer__admision-content>div {
+.footer__admision-content > div {
     display: flex;
     gap: 10px;
 }
 
 .footer__social-icons {
     margin-top: 8px;
+    display: flex;
 }
 
 /* .footer__icon{
@@ -49,8 +50,12 @@
     font-size: 1.45rem;
 } */
 
-.footer__social-icons {
-    display: flex;
+.footer a{
+    padding: 2px 0px;
+}
+
+.footer a:hover{
+    cursor: pointer;
 }
 
 .footer__icon {

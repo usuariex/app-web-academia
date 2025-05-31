@@ -61,6 +61,7 @@
 	display: flex;
 	justify-content: center;
 	align-items: center;
+	position: relative;
 
 }
 
@@ -73,10 +74,59 @@
 }
 
 
-.header__link:hover {
+.header__menu-item:hover fa-icon,
+.header__menu-item:hover  .header__link {
 	color: rgb(0, 179, 219);
+	cursor: pointer;
 }
 
+.header__menu-item:hover  .header__link,
+.submenu__item a:hover{
+	cursor: pointer;
+}
+
+/* Submenu */
+.submenu {
+
+	position: absolute;
+	top: 115%;
+	right: 50%px;
+	width: max-content;
+	color: var(--primary-color);
+	background-color: #FFF;
+	box-shadow: 1px 2px 10px rgba(0,0,0,.2);
+	border-radius: 5px;
+	padding: 20px 8px;
+
+	opacity: 0;
+	visibility: hidden;
+	transition: opacity 0.3s ease, visibility 0.3s;
+
+
+}
+
+.submenu__item{
+	padding: 0px 12px;
+	margin-bottom: 12px;
+}
+
+.header__menu-item:hover .submenu,
+.submenu.visible {
+	opacity: 1;
+	visibility: visible;
+}
+
+.visible {
+	opacity: 1;
+	visibility: visible;
+}
+
+.submenu__item:hover{
+	cursor: pointer;
+}
+
+
+/* boton postular*/
 
 .header__btn {
 	display: flex;
@@ -101,7 +151,10 @@
 	background-color: white;
 	color: #0096c0;
 	cursor: pointer;
+
 }
+
+
 
 
 
@@ -117,7 +170,7 @@
 	z-index: 998;
 }
 
-.form-flotante{
+.form-flotante {
 	position: fixed;
 	top: 50%;
 	left: 50%;
@@ -144,6 +197,3 @@
 .form-flotante__conteiner fa-icon:hover {
 	cursor: pointer;
 }
-
-
-

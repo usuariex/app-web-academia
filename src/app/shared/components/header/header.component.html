@@ -1,20 +1,51 @@
 <header class="header">
   <div class="header__barra"></div>
   <div class="header__container container">
-    <div class="header__logo">
-      <a class="header__logo-link" href="">
+    <div routerLink="/home" class="header__logo">
+      <a  class="header__logo-link">
         <img class="header__logo-image" src="images/_2304126794720.svg" alt="logo">
       </a>
     </div>
     <div class="header__content">
       <nav class="header__nav">
         <ul class="header__menu">
-          <li class="header__menu-item"><a class="header__link" routerLink="/home">Inicio</a></li>
-          <li class="header__menu-item"><a class="header__link" routerLink="/about">Nosotros</a></li>
-          <li class="header__menu-item"><a class="header__link" routerLink="/admission">Admision</a></li>
-          <li class="header__menu-item"><a class="header__link" routerLink="/study-plan">Propuesta
-              academica</a></li>
-          <li class="header__menu-item"><a class="header__link">Blog Informativo</a></li>
+          <li class="header__menu-item">
+            <a class="header__link" routerLink="/home">Inicio</a>
+          </li>
+
+          <li class="header__menu-item" (click)="toggleSubmenu('menu2')">
+            <a class="header__link">Nosotros</a>
+            <fa-icon [icon]="iconService.iAngleDown"></fa-icon>
+            <ul class="submenu" [ngClass]="{ 'visible': activeSubmenu === 'menu2' }">
+              <li class="submenu__item"><a (click)="updateSectionSvc.goTo('about', 0)">¿Quienes somos?</a></li>
+              <li class="submenu__item"><a (click)="updateSectionSvc.goTo('about', 1)">historia</a></li>
+              <li class="submenu__item"><a (click)="updateSectionSvc.goTo('about', 2)">filosofia</a></li>
+              <li class="submenu__item"><a (click)="updateSectionSvc.goTo('about', 3)">Mision y vision</a></li>
+            </ul>
+          </li>
+
+          <li class="header__menu-item">
+            <a class="header__link" routerLink="/admission">Admision</a>
+          </li>
+
+
+          <li class="header__menu-item" (click)="toggleSubmenu('menu3')">
+            <a class="header__link">Propuesta academica</a>
+            <fa-icon [icon]="iconService.iAngleDown"></fa-icon>
+            <ul class="submenu" [ngClass]="{ 'visible': activeSubmenu === 'menu3' }">
+              <li class="submenu__item"><a (click)="updateSectionSvc.goTo('studyPlan', 0)">decripcion</a></li>
+              <li class="submenu__item"><a (click)="updateSectionSvc.goTo('studyPlan', 1)">Formacion academica</a></li>
+              <li class="submenu__item"><a (click)="updateSectionSvc.goTo('studyPlan', 2)">Formacion física</a></li>
+              <li class="submenu__item"><a (click)="updateSectionSvc.goTo('studyPlan', 3)">Desarrollo integral</a></li>
+              <li class="submenu__item"><a (click)="updateSectionSvc.goTo('studyPlan', 4)">Evaluaciones</a></li>
+            </ul>
+          </li>
+
+
+          <li class="header__menu-item">
+            <a class="header__link">Blog Informativo</a>
+          </li>
+
         </ul>
       </nav>
       <div class="header__btn">

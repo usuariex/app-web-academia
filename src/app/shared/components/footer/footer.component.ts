@@ -1,22 +1,22 @@
 import { Component } from '@angular/core';
+import { RouterModule } from '@angular/router';
 import { FontAwesomeModule } from '@fortawesome/angular-fontawesome';
-import {faAt} from '@fortawesome/free-solid-svg-icons'; 
-import { faFacebook, faTiktok, faInstagram} from '@fortawesome/free-brands-svg-icons';
+
 import { IconsService } from '../../../services/icons.service';
+import {UpdateSectionService} from '../../../services/update-section.service'
+
 @Component({
   selector: 'ac-footer',
-  imports: [FontAwesomeModule],
+  imports: [FontAwesomeModule, RouterModule],
   templateUrl: './footer.component.html',
   styleUrl: './footer.component.css'
 })
 export class FooterComponent {
 
-  email = faAt;
-  facebook = faFacebook;
-  tictok = faTiktok;
-  instagram = faInstagram;
-
-   constructor(public iconService: IconsService){
+   constructor(
+    public iconService: IconsService,
+    public updSectionSvc: UpdateSectionService
+   ){
 
    }
 

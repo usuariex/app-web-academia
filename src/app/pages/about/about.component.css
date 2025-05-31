@@ -31,6 +31,8 @@
 
 .sidebar__item{
     position: relative;
+    background-color: white;
+    margin-bottom: 8px;
 }
 
 .sidebar__link {
@@ -41,7 +43,8 @@
 }
 
 .sidebar__item:hover {
-    background-color: #EBEBEB;
+    cursor: pointer;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.05)
 }
 
 .active {
