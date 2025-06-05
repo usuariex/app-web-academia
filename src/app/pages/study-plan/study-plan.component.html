@@ -11,25 +11,28 @@
 	<div class="formacion__conteiner container">
 		<div class="toolbar">
 			<ul class="toolbar__list">
-				<li class="toolbar__item">
-					<a class="toolbar__link" [ngClass]="{'xd': selectedOption == 0, 'claseActiva': selectedOption === 0}"
-						(click)="changeOption(0)">Descripcion
-						formacion</a>
+				<li>
+					<a class="toolbar__link" [ngClass]="{'claseActiva': selectedOption === 0}"
+						(click)="changeOption(0)">Descripcion formacion</a>
 				</li>
-				<li class="toolbar__item">
-					<a class="toolbar__link" [ngClass]="{'xd': selectedOption === 1, 'claseActiva': selectedOption === 1}"
+
+				<li>
+					<a class="toolbar__link" [ngClass]="{'claseActiva': selectedOption === 1}"
 						(click)="changeOption(1)">Preparacion academica</a>
 				</li>
-				<li class="toolbar__item">
-					<a class="toolbar__link" [ngClass]="{'xd': selectedOption === 2 , 'claseActiva': selectedOption === 2}"
+
+				<li>
+					<a class="toolbar__link" [ngClass]="{'claseActiva': selectedOption === 2}"
 						(click)="changeOption(2)">Preparacion fisica</a>
 				</li>
-				<li class="toolbar__item">
-					<a class="toolbar__link" [ngClass]="{'xd': selectedOption === 3, 'claseActiva': selectedOption === 3}"
+
+				<li>
+					<a class="toolbar__link" [ngClass]="{'claseActiva': selectedOption === 3}"
 						(click)="changeOption(3)">Desarrollo Integral</a>
 				</li>
-				<li class="toolbar__item">
-					<a class="toolbar__link" [ngClass]="{'xd': selectedOption === 4, 'claseActiva': selectedOption === 4}"
+
+				<li>
+					<a class="toolbar__link" [ngClass]="{'claseActiva': selectedOption === 4}"
 						(click)="changeOption(4)">Evaluaciones</a>
 				</li>
 			</ul>
