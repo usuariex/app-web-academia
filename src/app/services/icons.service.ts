@@ -1,12 +1,15 @@
 import { Injectable } from '@angular/core';
 import { faFilePdf } from '@fortawesome/free-regular-svg-icons';
-import {faAnglesRight, faAt, faPhone, faXmark, faAngleDown, faChevronRight, faChevronLeft, faArrowRight } from '@fortawesome/free-solid-svg-icons';
+import {faBars, faAnglesRight, faAt, faPhone, faXmark, faAngleDown, faChevronRight, faChevronLeft, faArrowRight } from '@fortawesome/free-solid-svg-icons';
 import { faTiktok, faFacebook, faWhatsapp, faInstagram } from '@fortawesome/free-brands-svg-icons';
 
 @Injectable({
   providedIn: 'root'
 })
 export class IconsService {
+
+  /* header */
+  imenu = faBars;
 
   /* home - silder  */
   iChevronLeft = faChevronLeft;

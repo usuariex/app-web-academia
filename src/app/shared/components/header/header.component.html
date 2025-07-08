@@ -1,5 +1,6 @@
 <header class="header">
   <div class="header__barra"></div>
+  <div class="header__full"></div>
   <div class="header__container container">
     <div routerLink="/home" class="header__logo">
       <a  class="header__logo-link">
@@ -8,7 +9,8 @@
     </div>
     <div class="header__content">
       <nav class="header__nav">
-        <ul class="header__menu">
+        <fa-icon class="header__mobile-menu" (click)="switchMenu()" [icon]="iconService.imenu"></fa-icon>
+        <ul class="header__menu" [class.active]="menuMobileAct">
           <li class="header__menu-item">
             <a class="header__link" routerLink="/home">Inicio</a>
           </li>
