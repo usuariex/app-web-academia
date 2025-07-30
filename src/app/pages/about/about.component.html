@@ -3,7 +3,7 @@
 		<img src="/images/nosotros/fondo-hero.jpg" alt="">
 	</div>
 	<div class="hero__title-container ">
-		<h1 class="hero__title container">ACADEMIA MORALES</h1>
+		<h1 class="hero__title container">ACADEMIA PREMILITAR Y POLICIAL MORALES</h1>
 	</div>
 </section>
 
@@ -36,7 +36,9 @@
 
 		<div class="content">
 			<div class="content__box">
-				<div class="content__section" *ngIf="selectedOption === 0">
+				@switch (selectedOption) {
+				@case (0) {
+				<div class="content__section">
 					<h2>¿Quiénes somos?</h2>
 					<p>En academia Morales, nos dedicamos a formar a los futuros líderes de las
 						fuerzas del orden. Nuestra academia ofrece una preparación integral que combina rigor académico,
@@ -44,8 +46,9 @@
 						excelencia y el compromiso, preparamos a nuestros cadetes para enfrentar los desafíos de la
 						seguridad pública con integridad y profesionalismo.</p>
 				</div>
-
-				<div class="content__section" *ngIf="selectedOption === 1">
+				}
+				@case (1) {
+				<div class="content__section">
 					<h2>Historia</h2>
 					<p>Lorem ipsum dolor sit amet consectetur adipisicing elit Lorem ipsum, dolor
 						sit amet consectetur adipisicing elit. Dignissimos dolorum omnis harum iusto, fuga minima velit
@@ -54,8 +57,9 @@
 						aperiam ut incidunt voluptatem, eveniet iusto blanditiis, accusantium autem sint doloremque,
 						accusamus numquam amet repudiandae nihil consectetur exercitationem.</p>
 				</div>
-
-				<div class="content__section" *ngIf="selectedOption === 2">
+				}
+				@case (2) {
+				<div class="content__section">
 					<h2>Formando policías con ética y compromiso.</h2>
 					<p>En academia morales, formamos a futuros agentes de policía comprometidos
 						con la justicia, la ética y el servicio a la comunidad. Creemos que un policía debe ser un
@@ -64,8 +68,9 @@
 						interpersonales y resiliencia mental y física. Promovemos una cultura de respeto, disciplina y
 						trabajo en equipo, valores esenciales para el éxito en las fuerzas del orden.</p>
 				</div>
-
-				<div class="content__section" *ngIf="selectedOption === 3">
+				}
+				@case (3) {
+				<div class="content__section">
 					<h2>Misión y Visión</h2>
 					<div class="content__mission-vision">
 						<div class="content__mission">
@@ -84,7 +89,7 @@
 							</p>
 						</div>
 					</div>
-					<h3 >Nuestros valores</h3>
+					<h3>Nuestros valores</h3>
 					<div class="content__values">
 						<div class="content__value">
 							<span class="content__value-name">Integridad</span>
@@ -119,6 +124,7 @@
 						</div>
 					</div>
 				</div>
+				}}
 			</div>
 		</div>
 	</div>

@@ -40,15 +40,17 @@
 
 		<div class="content">
 			<div class="content__box">
-				<div class="content__section" *ngIf="selectedOption === 0">
+				@switch (selectedOption) {
+				@case (0) {
+				<div class="content__section">
 					<h2>¿Porque debo prepararme en morales?</h2>
 					<p>En nuestra academia recibirás una formación completa que combina
 						preparación física intensiva, desarrollo académico y orientación personalizada. Te brindamos las
 						herramientas necesarias para superar este desafío con confianza, apoyándote en cada paso de tu
 						camino. Nos enfocamos en brindarte las herramientas necasarias par tu ingreso.</p>
 				</div>
-
-				<div class="content__section" *ngIf="selectedOption === 1">
+				}@case (1) {
+				<div class="content__section">
 					<h2>Preparacion academica</h2>
 					<p>formación académica integral que cubre los conocimientos teóricos y
 						prácticos esenciales para tu ingreso prepolicial. Desde materias clave hasta estrategias para
@@ -76,8 +78,9 @@
 						<li>Botanica</li>
 					</ul>
 				</div>
-
-				<div class="content__section" *ngIf="selectedOption === 2">
+				}
+				@case (2) {
+				<div class="content__section">
 					<h2>Preparacion física</h2>
 					<p>Nuestro programa de preparación física está diseñado para desarrollar tu
 						fuerza, resistencia y habilidades motrices, asegurando que cumplas con las exigentes pruebas
@@ -93,7 +96,9 @@
 						<li>FLexion abdominal</li>
 					</ul>
 				</div>
-				<div class="content__section content__section--personal-growth" *ngIf="selectedOption === 3">
+				}
+				@case (3) {
+				<div class="content__section content__section--personal-growth">
 					<h2>Desarrollo Integral</h2>
 					<img class="content__image" src="images/main/prep-espiritual.jpg" alt="">
 					<p>Nuestro programa de preparación física está diseñado para desarrollar tu
@@ -106,7 +111,9 @@
 						<li>formacion en valores</li>
 					</ul>
 				</div>
-				<div class="content__section" *ngIf="selectedOption === 4">
+				}
+				@case (4) {
+				<div class="content__section">
 					<h2>Evaluaciones</h2>
 					<p>Realizamos evaluaciones para medir tus habilidades físicas, conocimientos
 						académicos y aptitudes psicológicas. Su importancia radica en identificar áreas de mejora y
@@ -117,10 +124,10 @@
 						<li>examen de logros .academicos</li>
 					</ul>
 				</div>
+				}}
+
 			</div>
 			<ac-form></ac-form>
 		</div>
 	</div>
-
-	<div ca></div>
 </div>
