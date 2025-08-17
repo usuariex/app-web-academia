@@ -1,2 +1,2 @@
 # acade
-This is an repository of test.
+This is a repository test repository.
