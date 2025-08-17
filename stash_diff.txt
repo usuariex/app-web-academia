@@ -1,0 +1,12 @@
+diff --git a/src/app/pages/about/about.component.html b/src/app/pages/about/about.component.html
+index fc15e54..2fde1f0 100644
+--- a/src/app/pages/about/about.component.html
++++ b/src/app/pages/about/about.component.html
+@@ -6,6 +6,7 @@
+ 		<h1 class="hero__title container">ACADEMIA PREMILITAR Y POLICIAL MORALES</h1>
+ 		<H2>este titulo estara en en el commit del centro</H2>
+ 		<h3>aqui se hace el cambio para el segundo commit</h3>
++		<h4>cambio para el wd</h4>
+ 	</div>
+ </section>
+ 
